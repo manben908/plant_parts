@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- 生菜（葉）：日式扁平教材風格 -->
+  <g transform="translate(60, 62)">
+    <!-- 外層波浪大綠葉 -->
+    <path d="M0 -42 C18 -44 36 -30 38 -10 C42 10 30 32 10 38 C-10 42 -34 32 -38 12 C-42 -8 -30 -34 -12 -40 C-8 -42 -4 -42 0 -42 Z" fill="#22c55e"/>
+    <!-- 中層嫩綠葉片 -->
+    <path d="M-2 -30 C14 -32 28 -18 28 0 C28 18 16 30 0 32 C-16 32 -28 20 -28 2 C-28 -16 -16 -28 -2 -30 Z" fill="#4ade80"/>
+    <!-- 內層淺綠嫩心 -->
+    <path d="M0 -16 C12 -16 18 -4 16 10 C14 22 4 28 -2 28 C-12 26 -18 16 -16 2 C-14 -10 -8 -16 0 -16 Z" fill="#86efac"/>
+    <!-- 清晰白色葉脈留白 -->
+    <path d="M0 34 V-22" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M0 16 L-18 2 M0 4 L-16 -10 M0 12 L18 -2 M0 -2 L14 -14" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- 底部短菜梗 -->
+    <path d="M-8 34 C-6 42 6 42 8 34 Z" fill="#dcfce7"/>
+  </g>
+</svg>

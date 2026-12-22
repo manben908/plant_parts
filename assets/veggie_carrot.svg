@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- 紅蘿蔔（根）：日式扁平教材風格 -->
+  <g transform="translate(60, 62)">
+    <!-- 綠色葉冠 -->
+    <path d="M-4 -28 C-16 -46 -28 -42 -22 -30 C-18 -24 -10 -24 -4 -28 Z" fill="#22c55e"/>
+    <path d="M0 -30 C-4 -50 6 -52 8 -36 C9 -30 4 -27 0 -30 Z" fill="#16a34a"/>
+    <path d="M4 -28 C16 -46 28 -40 22 -28 C17 -22 10 -24 4 -28 Z" fill="#4ade80"/>
+    <!-- 橘色蘿蔔主體（肉質根） -->
+    <path d="M-19 -22 C-20 -30 20 -30 19 -22 C18 0 10 26 2 38 C0 41 -2 41 -4 38 C-12 26 -18 0 -19 -22 Z" fill="#f97316"/>
+    <!-- 亮橘高光 -->
+    <path d="M-11 -20 C-11 -4 -7 14 -3 28" stroke="#fdba74" stroke-width="3.5" stroke-linecap="round" fill="none" opacity="0.65"/>
+    <!-- 白色扁平紋路留白 -->
+    <path d="M-13 -12 H-2 M4 -4 H13 M-10 6 H0 M2 16 H9 M-6 24 H1" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" opacity="0.85"/>
+    <!-- 細小鬚根 -->
+    <path d="M-1 39 C-4 45 -8 47 -10 49 M0 39 C3 45 7 47 10 48 M-13 8 C-19 10 -22 13 -24 16 M12 10 C18 12 21 15 23 18" stroke="#ea580c" stroke-width="2" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>
